@@ -27,6 +27,16 @@ public class Tugasmodulmethod2 {
     
     public static void main(String[] args) {
         // TODO code application logic here
+        double p = Double.parseDouble(JOptionPane.showInputDialog("Masukkan panjang : "));
+        double l = Double.parseDouble(JOptionPane.showInputDialog("masukkan lebar : "));
+        double luasPP = luasPersegiPanjang(p, l);
+        
+        double a = Double.parseDouble(JOptionPane.showInputDialog("Masukkan alas : "));
+        double t = Double.parseDouble(JOptionPane.showInputDialog("Masukkan tinggi : "));
+        double luasS = luasSegitiga(a, t);
+        
+        double r = Double.parseDouble(JOptionPane.showInputDialog("Masukkan Jari-jari : "));
+        double luasL = luasLingkaran(r);
     }
     
 }
