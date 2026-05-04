@@ -1,0 +1,32 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+package tugasmodulmethod2;
+
+import javax.swing.JOptionPane;
+/**
+ *
+ * @author rizal
+ */
+public class Tugasmodulmethod2 {
+
+    /**
+     * @param args the command line arguments
+     */
+    
+    static double luasPersegiPanjang(double panjang, double lebar){
+        return panjang * lebar;
+    }
+    static double luasSegitiga(double alas, double tinggi){
+        return alas * tinggi;
+    }
+    static double luasLingkaran(double r ){
+        return Math.PI *r*r;
+    }
+    
+    public static void main(String[] args) {
+        // TODO code application logic here
+    }
+    
+}
