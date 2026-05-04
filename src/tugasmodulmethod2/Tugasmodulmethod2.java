@@ -19,7 +19,7 @@ public class Tugasmodulmethod2 {
         return panjang * lebar;
     }
     static double luasSegitiga(double alas, double tinggi){
-        return alas * tinggi;
+        return 0.5 * alas * tinggi;
     }
     static double luasLingkaran(double r ){
         return Math.PI *r*r;
@@ -37,6 +37,13 @@ public class Tugasmodulmethod2 {
         
         double r = Double.parseDouble(JOptionPane.showInputDialog("Masukkan Jari-jari : "));
         double luasL = luasLingkaran(r);
+        
+        String hasil =
+                "luas Persegi Panjang = "+luasPP +
+                "\nluas Segitiga = "+luasS +
+                "\nluas Lingkaran = "+String.format("%.2f", luasL);
+        
+        JOptionPane.showMessageDialog(null, hasil);
     }
     
 }
