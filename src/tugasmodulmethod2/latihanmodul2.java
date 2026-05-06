@@ -9,14 +9,19 @@ package tugasmodulmethod2;
  * @author rizal
  */
 public class latihanmodul2 {
-    int bil =10;
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+        // TODO code application logic here
+        int bil =10;
         String b[]={"a", "b", "c"};
         try {
             System.out.println(bil/0);
             System.out.println(b[3]);
         } catch (ArithmeticException ai){
             System.out.println("Error Aritmatik");
-            System.out.println(ai.getMessage ());
+            System.out.println(ai.getMessage());
         }catch (ArrayIndexOutOfBoundsException n){
                 System.out.println(" Error karena melebihi kapasitas array");
                 System.out.println(n.getMessage ());
@@ -24,5 +29,7 @@ public class latihanmodul2 {
             System.out.println("Ada error");
             System.out.println(e.getMessage ());
         }   
+    } 
 }
+
 
